@@ -6,6 +6,7 @@
 ## Install
 To install using [vim-plug](https://github.com/junegunn/vim-plug) add this line to your `vimrc`:  
 ```vim
+Plug 'NoSavedDATA/nsk-vim'
 Plug 'NoSavedDATA/nsk-vim-dark'
 ```
 
