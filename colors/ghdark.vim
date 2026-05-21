@@ -649,17 +649,17 @@ hi! link jsonString String
 hi! link jsonKeyword jsonString
 hi! link jsonQuote jsonString
 
-" nsk
+" neve
 
-hi! link nskRedKeyword Keyword
-hi! link nskType GhBlue 
-hi! link nskParen GhBlue 
-hi! link nskAsyncs GhGreen
-hi! link nskFuncDef GhRed
-hi! link nskFuncType GhBlue
-hi! link nskFuncName GhPurp
-hi! link nskClassDef GhRed
-hi! link nskClassName GhPurp
+hi! link neveRedKeyword Keyword
+hi! link neveType GhBlue 
+hi! link neveParen GhBlue 
+hi! link neveAsyncs GhGreen
+hi! link neveFuncDef GhRed
+hi! link neveFuncType GhBlue
+hi! link neveFuncName GhPurp
+hi! link neveClassDef GhRed
+hi! link neveClassName GhPurp
 
-hi! link nskAnyTypeType GhBlue
+hi! link neveAnyTypeType GhBlue
 
